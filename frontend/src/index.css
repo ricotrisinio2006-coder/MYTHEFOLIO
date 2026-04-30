@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', 'Montserrat', sans-serif; /* modern café vibe */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f5efe6; /* latte cream */
+  color: #3e2a1f; /* espresso brown */
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+/* Custom Styles */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  background-color: #6f4e37; /* espresso brown */
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #4b2e20; /* darker roast */
+  transform: translateY(-2px); /* subtle lift */
+}
+
+input, textarea, select {
+  font-family: inherit;
+  border: 1px solid #c7b299; /* cappuccino beige */
+  border-radius: 6px;
+  padding: 10px;
+  background-color: #fffdf8; /* latte foam */
+}
+
+.error-msg {
+  color: #b71c1c;
+  margin: 10px 0;
+  padding: 10px;
+  background-color: #ffebee;
+  border-radius: 4px;
+  border-left: 4px solid #b71c1c;
+}
+
+.success-msg {
+  color: #2e7d32;
+  margin: 10px 0;
+  padding: 10px;
+  background-color: #e8f5e9;
+  border-radius: 4px;
+  border-left: 4px solid #2e7d32;
+}
+
+/* Extra coffee shop touches */
+header .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #6f4e37; /* espresso */
+}
+
+footer {
+  background-color: #6f4e37;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+.nav-menu li a.active {
+  border-bottom: 2px solid #c7b299; /* cappuccino accent */
+}
